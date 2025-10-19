@@ -1,0 +1,22 @@
+{
+  "name": "prakher-portfolio",
+  "version": "1.0.0",
+  "description": "Prakher Bhatnagar's Portfolio Website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Static site - no build needed'",
+    "start": "serve -s . -l 3000"
+  },
+  "keywords": [
+    "portfolio",
+    "full-stack-developer",
+    "web-development",
+    "prakher-bhatnagar"
+  ],
+  "author": "Prakher Bhatnagar",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
